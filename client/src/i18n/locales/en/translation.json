@@ -1,0 +1,497 @@
+{
+  "meta": {
+    "title": "Life Medicity Hospital | Multi-Speciality Hospital in Jabalpur",
+    "description": "Life Medicity Hospital in Aaga Chowk, Jabalpur offers 24x7 emergency care, 30+ multi and super specialities, modern diagnostics, and cashless insurance support."
+  },
+  "common": {
+    "skipToContent": "Skip to main content",
+    "open24x7": "Open 24x7"
+  },
+  "errors": {
+    "nameRequired": "Please enter your full name (at least 2 characters).",
+    "emailInvalid": "Please enter a valid email address.",
+    "phoneInvalid": "Please enter a valid 10-digit Indian mobile number.",
+    "dateRequired": "Please select a preferred appointment date.",
+    "datePast": "Please choose today or a future date.",
+    "messageMaxLength": "Please keep your message within 500 characters."
+  },
+  "topbar": {
+    "shortAddress": "Aaga Chowk, Jabalpur, MP",
+    "emergencyPrefix": "24x7 Emergency:",
+    "whatsapp": "WhatsApp",
+    "whatsappAria": "Chat on WhatsApp"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "departments": "Departments",
+    "facilities": "Facilities",
+    "reviews": "Reviews",
+    "faqs": "FAQs",
+    "contact": "Contact",
+    "bookAppointment": "Book Appointment",
+    "logoAria": "Life Medicity Hospital - Go to top",
+    "primaryNavAria": "Primary navigation",
+    "mobileNavAria": "Mobile navigation",
+    "mobileNavLinksAria": "Mobile navigation links",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "quickContact": "Quick Contact (24x7)",
+    "whatsappUs": "WhatsApp Us",
+    "language": "Language"
+  },
+  "hero": {
+    "eyebrow": "Life Medicity Hospital • Jabalpur",
+    "titleStart": "Advanced Treatment with ",
+    "titleHighlight": "Gentle Care",
+    "subtitle": "Multi-speciality care under one roof, with experienced specialists, modern diagnostics and 24x7 emergency support in Jabalpur.",
+    "secondOpinion": "Get a second opinion from us.",
+    "bookAppointment": "Book Appointment",
+    "callNow": "Call Now",
+    "imageAlt": "Life Medicity Multi Speciality Hospital building in Jabalpur",
+    "happyPatients": "1400+ Happy Patients",
+    "googleReviewsSummary": "{{rating}}★ ({{count}} Google Reviews)",
+    "trustChips": {
+      "emergency": "24x7 Emergency",
+      "insurance": "Cashless Insurance",
+      "specialities": "30+ Specialities"
+    },
+    "empanelment": {
+      "cghsTitle": "CGHS",
+      "cghsSubtitle": "Empanelled Hospital",
+      "ayushmanTitle": "Ayushman Bharat",
+      "ayushmanSubtitle": "(PM-JAY) Facility",
+      "cashlessTitle": "Cashless Insurance Facility",
+      "cashlessSubtitle": "Major TPAs & Insurers",
+      "emergencyTitle": "24×7 Emergency & Ambulance",
+      "emergencySubtitle": "Immediate Care & Support"
+    },
+    "quickActions": {
+      "appointments": "Appointments",
+      "ambulance": "Ambulance",
+      "emergencyCase": "Emergency Case"
+    }
+  },
+  "popup": {
+    "title": "Get a free callback from our care team",
+    "subtitle": "Share your details and our desk will connect with you promptly.",
+    "eyebrow": "Quick Enquiry",
+    "description": "Need guidance or an appointment? Request a callback.",
+    "closeAria": "Close callback form",
+    "trustPoints": {
+      "emergency": "24x7 Emergency & Ambulance",
+      "specialists": "Experienced Specialists",
+      "insurance": "Cashless Insurance & TPA"
+    },
+    "fields": {
+      "fullNameLabel": "Full Name",
+      "fullNamePlaceholder": "Enter your full name",
+      "emailLabel": "Email (Optional)",
+      "emailPlaceholder": "you@example.com",
+      "phoneLabel": "Phone Number",
+      "phonePlaceholder": "10-digit mobile number"
+    },
+    "submit": "Submit",
+    "submitError": "Something went wrong. Please try again or call us directly.",
+    "successTitle": "Request Received",
+    "successMessage": "Thank you, we will call you shortly."
+  },
+  "appointment": {
+    "eyebrow": "Appointments",
+    "title": "Book an Appointment",
+    "subtitle": "Request a consultation with our specialists and our care desk will confirm your slot.",
+    "fields": {
+      "fullNameLabel": "Full Name",
+      "fullNamePlaceholder": "Enter patient name",
+      "phoneLabel": "Phone Number",
+      "phonePlaceholder": "10-digit mobile number",
+      "emailLabel": "Email ID (Optional)",
+      "emailPlaceholder": "you@example.com",
+      "preferredDateLabel": "Preferred Date",
+      "departmentLabel": "Department (Optional)",
+      "departmentPlaceholder": "Select a department (optional)",
+      "messageLabel": "Write your problem",
+      "messagePlaceholder": "Briefly share your symptoms or consultation need..."
+    },
+    "charCounter": "{{count}} / 500",
+    "submit": "Book Appointment",
+    "privacyNote": "Your details are used only to contact you about your appointment.",
+    "submitError": "Unable to submit right now. Please try again or call our desk.",
+    "successTitle": "Appointment Request Sent",
+    "successMessage": "Thank you for reaching out. Our appointment desk will call you shortly to confirm your visit.",
+    "bookAnother": "Book Another Appointment",
+    "careDeskImageAlt": "Patient Care Desk at Life Medicity Hospital assisting a visitor",
+    "careDeskTitle": "Dedicated Patient Care Desk",
+    "careDeskPrompt": "Need urgent assistance? Call our 24x7 desk at",
+    "badgeTitle": "Open 24x7",
+    "badgeSubtitle": "Emergency & OPD Support"
+  },
+  "about": {
+    "eyebrow": "About Us",
+    "title": "Comprehensive Healthcare Under One Roof",
+    "subtitle": "Serving Jabalpur, Mahakaushal, and the Vindhya region with clinical care and modern infrastructure.",
+    "campusImageAlt": "Life Medicity Hospital 86,000 sq ft campus at Aaga Chowk, Jabalpur",
+    "campusTitle": "86,000 sq ft Campus",
+    "campusSubtitle": "Serving the Mahakaushal & Vindhya region at {{address}}",
+    "paragraph1": "Life Medicity Hospital is set on an 86,000 sq ft campus with in-house facilities for over 30 multi and super specialities available under one roof. It also houses Mahakaushal's first international piles clinic and a GI physiology lab, created to provide the best healthcare facility for the people of the Mahakaushal and Vindhya region.",
+    "paragraph2": "A team of eminent consultants ensures the highest standards are always maintained. Our aim has always been to bring world-class medical care within the reach of the common man.",
+    "stats": {
+      "beds": "Beds Facility",
+      "staff": "Trained Staff",
+      "doctors": "Doctors",
+      "patients": "Happy Patients"
+    }
+  },
+  "departments": {
+    "eyebrow": "Centres of Excellence",
+    "title": "Our Medical Departments",
+    "subtitle": "Specialized clinical teams and diagnostic services available under one roof.",
+    "filterAria": "Filter departments by category",
+    "bookConsultation": "Book Consultation",
+    "categories": {
+      "All": "All",
+      "Diagnostics": "Diagnostics",
+      "Surgical": "Surgical",
+      "Medical": "Medical",
+      "Wellness": "Wellness"
+    },
+    "items": {
+      "physiotherapy-wellness": {
+        "name": "Physiotherapy & Wellness",
+        "description": "Rehabilitation, mobility support, and guided physical recovery programs."
+      },
+      "radiology": {
+        "name": "Radiology",
+        "description": "Diagnostic imaging services supporting accurate clinical evaluation."
+      },
+      "pathology": {
+        "name": "Pathology",
+        "description": "In-house laboratory testing for timely routine and specialized reports."
+      },
+      "gynecology": {
+        "name": "Gynecology",
+        "description": "Women’s health consultations, maternity care, and obstetric services."
+      },
+      "dermatology": {
+        "name": "Dermatology",
+        "description": "Clinical care for skin, hair, and nail conditions across all age groups."
+      },
+      "oral-maxillofacial-surgery": {
+        "name": "Oral & Maxillofacial Surgery",
+        "description": "Surgical care for facial, jaw, and oral conditions."
+      },
+      "gastroenterology": {
+        "name": "Gastroenterology",
+        "description": "Digestive health evaluation supported by our GI physiology lab."
+      },
+      "cardiology": {
+        "name": "Cardiology",
+        "description": "Comprehensive heart consultations, monitoring, and cardiac care."
+      },
+      "nephrology": {
+        "name": "Nephrology",
+        "description": "Kidney health management and dedicated in-house dialysis support."
+      },
+      "pulmonology": {
+        "name": "Pulmonology",
+        "description": "Respiratory care for lung, airway, and breathing conditions."
+      },
+      "internal-medicine": {
+        "name": "Internal Medicine",
+        "description": "Primary adult medical care and management of acute or chronic illnesses."
+      },
+      "urology": {
+        "name": "Urology",
+        "description": "Medical and surgical care for urinary tract and related conditions."
+      },
+      "orthopaedic-trauma-care": {
+        "name": "Orthopaedic & Trauma Care",
+        "description": "Bone, joint replacement, fracture, and emergency trauma care."
+      },
+      "oncology": {
+        "name": "Oncology",
+        "description": "Coordinated medical and surgical oncology consultations and care."
+      },
+      "ent": {
+        "name": "ENT",
+        "description": "Evaluation and care for ear, nose, and throat conditions."
+      }
+    }
+  },
+  "facilities": {
+    "eyebrow": "Hospital Infrastructure",
+    "title": "Our Facilities",
+    "subtitle": "Modern clinical, diagnostic, and inpatient spaces built for patient comfort and safety.",
+    "viewLightbox": "View {{title}} in lightbox",
+    "lightbox": {
+      "close": "Close lightbox",
+      "prev": "Previous facility",
+      "next": "Next facility"
+    },
+    "items": {
+      "operationTheatre": {
+        "title": "Operation Theatre",
+        "alt": "Equipped operation theatre at Life Medicity Hospital"
+      },
+      "pharmacyArea": {
+        "title": "Pharmacy Area",
+        "alt": "In-house hospital pharmacy counter at Life Medicity Hospital"
+      },
+      "patientWaitingArea": {
+        "title": "Patient Waiting Area",
+        "alt": "Seating and patient waiting area at Life Medicity Hospital"
+      },
+      "opdChamber": {
+        "title": "OPD Chamber",
+        "alt": "Outpatient department consultation corridor at Life Medicity Hospital"
+      },
+      "registrationCounters": {
+        "title": "Registration Counters",
+        "alt": "Patient registration and help desk counters at Life Medicity Hospital"
+      },
+      "pathologyLab": {
+        "title": "Pathology Lab",
+        "alt": "Diagnostic pathology laboratory at Life Medicity Hospital"
+      },
+      "dialysisUnit": {
+        "title": "Dialysis Unit",
+        "alt": "Dedicated dialysis unit at Life Medicity Hospital"
+      },
+      "iccuArea": {
+        "title": "ICCU Area",
+        "alt": "Intensive coronary care unit (ICCU) beds at Life Medicity Hospital"
+      },
+      "singleRoom": {
+        "title": "Single Room",
+        "alt": "Private single patient room at Life Medicity Hospital"
+      },
+      "twinBeddedWard": {
+        "title": "Twin Bedded Ward",
+        "alt": "Twin bedded patient ward at Life Medicity Hospital"
+      }
+    }
+  },
+  "testimonials": {
+    "eyebrow": "Patient Feedback",
+    "title": "Trusted by Families Across Jabalpur",
+    "subtitle": "Verified ratings and patient experiences from our Google Business profile.",
+    "starsAria": "{{rating}} out of 5 stars",
+    "basedOn": "Based on <strong>{{count}}</strong> Google reviews",
+    "readAll": "Read all reviews on Google"
+  },
+  "faqs": {
+    "eyebrow": "Help & Guidance",
+    "title": "Frequently Asked Questions",
+    "subtitle": "Quick answers about appointments, 24x7 emergency care, insurance, and department visits.",
+    "filterAria": "Filter FAQs by department",
+    "categories": {
+      "all": "All",
+      "general": "General",
+      "cardiology": "Cardiology",
+      "orthopaedic": "Orthopaedic & Trauma Care",
+      "gynecology": "Gynecology",
+      "nephrology": "Nephrology",
+      "gastroenterology": "Gastroenterology",
+      "pulmonology": "Pulmonology",
+      "urology": "Urology",
+      "oncology": "Oncology",
+      "dermatology": "Dermatology",
+      "ent": "ENT",
+      "radiologyPathology": "Radiology and Pathology",
+      "physiotherapy": "Physiotherapy"
+    },
+    "helpDesk": {
+      "badge": "24x7 Help Desk",
+      "title": "Still have questions? Call us",
+      "description": "Speak directly with our hospital desk for appointment slots, ambulance support, or cashless insurance queries.",
+      "callCta": "Call {{phone}}",
+      "whatsappCta": "WhatsApp Support",
+      "whatsappMessage": "Hello Life Medicity Hospital, I have a question.",
+      "landline": "Landline: {{phone}}"
+    },
+    "items": {
+      "general": [
+        {
+          "q": "How can I book an appointment at Life Medicity Hospital?",
+          "a": "You can book an appointment online using the Book Appointment form on this page, or call our appointment desk directly at +91 7489323226 or 0761-4925150 / 51."
+        },
+        {
+          "q": "Is emergency care available 24x7?",
+          "a": "Yes, our emergency and trauma desk operates 24x7, including round-the-clock medical staff and support. For urgent cases, please call +91 7489323226 immediately."
+        },
+        {
+          "q": "Do you support cashless insurance and TPA services?",
+          "a": "Yes, we are empanelled with major insurance companies and TPAs including Bajaj Allianz, Care Health Insurance, Medi Assist, FHPL, and HDFC ERGO. Please carry your policy card and ID at the time of admission or enquiry."
+        },
+        {
+          "q": "What documents should I carry for my first visit or admission?",
+          "a": "Please carry a valid government photo ID, any previous medical records, prescriptions, recent lab or imaging reports, and your health insurance card if applicable."
+        },
+        {
+          "q": "How and when can I collect diagnostic or lab reports?",
+          "a": "Report timelines depend on the specific test. You can check collection timings at the registration and pathology desk, or call our helpline with your registration details."
+        },
+        {
+          "q": "Is ambulance service available at the hospital?",
+          "a": "Yes, ambulance assistance is available 24x7. You can request an ambulance anytime by calling +91 7489323226."
+        }
+      ],
+      "cardiology": [
+        {
+          "q": "What should I bring to a Cardiology consultation?",
+          "a": "Please bring your previous ECGs, echocardiogram reports, blood test results, and a list of all current medications so the specialist can review your history thoroughly."
+        },
+        {
+          "q": "When should someone seek immediate emergency care for chest discomfort?",
+          "a": "Sudden chest pain, shortness of breath, dizziness, or pain radiating to the arm or jaw requires immediate emergency evaluation. Please visit our 24x7 emergency desk or call +91 7489323226. Please consult our specialist for personal advice."
+        }
+      ],
+      "orthopaedic": [
+        {
+          "q": "Do I need to bring previous X-rays or MRI scans for an orthopaedic visit?",
+          "a": "Yes, carrying any recent X-rays, MRI/CT scans, and prior discharge summaries helps our orthopaedic team evaluate your joint or bone concern without repeating tests unnecessarily."
+        },
+        {
+          "q": "Are fractures and accidental injuries handled 24x7?",
+          "a": "Yes, our 24x7 emergency and trauma unit attends to acute injuries and fractures round the clock. Please consult our specialist for personal advice."
+        }
+      ],
+      "gynecology": [
+        {
+          "q": "How can I schedule a Gynecology or maternity consultation?",
+          "a": "You can select Gynecology in our Book Appointment form or call +91 7489323226 to schedule an OPD visit with our consultant."
+        },
+        {
+          "q": "What records are helpful for a routine or prenatal check-up?",
+          "a": "Please carry prior ultrasound scans, blood reports, and any ongoing prescription notes. Please consult our specialist for personal advice."
+        }
+      ],
+      "nephrology": [
+        {
+          "q": "Does Life Medicity Hospital have an in-house Dialysis Unit?",
+          "a": "Yes, we have a dedicated in-house Dialysis Unit alongside our Nephrology department. You can call our desk for slot availability and scheduling."
+        },
+        {
+          "q": "What reports should I carry for a kidney consultation?",
+          "a": "Recent kidney function tests (creatinine, electrolytes), urine reports, and blood pressure logs are helpful for your consultation. Please consult our specialist for personal advice."
+        }
+      ],
+      "gastroenterology": [
+        {
+          "q": "Do you have specialized GI and piles care facilities?",
+          "a": "Yes, our campus houses a GI physiology lab and Mahakaushal’s first international piles clinic under one roof."
+        },
+        {
+          "q": "Should I fast before a Gastroenterology consultation?",
+          "a": "Routine OPD consultations do not require fasting unless specifically instructed for an ultrasound or procedure. Please check with our desk when booking. Please consult our specialist for personal advice."
+        }
+      ],
+      "pulmonology": [
+        {
+          "q": "What should I bring for a respiratory or breathing consultation?",
+          "a": "Please bring any prior chest X-rays, spirometry reports, and details of inhalers or medications you currently use."
+        },
+        {
+          "q": "When is breathing difficulty considered an emergency?",
+          "a": "Sudden or severe breathlessness, bluish lips, or chest tightness should be evaluated immediately at our 24x7 emergency department. Please consult our specialist for personal advice."
+        }
+      ],
+      "urology": [
+        {
+          "q": "What reports are useful for a Urology appointment?",
+          "a": "Please carry recent ultrasound reports, urine routine/culture results, and any previous surgical or medication notes."
+        },
+        {
+          "q": "When should urinary symptoms be checked promptly?",
+          "a": "Persistent pain, fever with urinary symptoms, blood in urine, or sudden difficulty passing urine should be evaluated promptly. Please consult our specialist for personal advice."
+        }
+      ],
+      "oncology": [
+        {
+          "q": "Does the hospital offer both medical and surgical oncology consultations?",
+          "a": "Yes, Life Medicity Hospital provides coordinated consultations across both medical and surgical oncology."
+        },
+        {
+          "q": "What documents are needed for a second opinion in Oncology?",
+          "a": "Please bring biopsy/pathology reports, CT/PET/MRI scans, blood work, and treatment summaries so our team can review everything carefully. Please consult our specialist for personal advice."
+        }
+      ],
+      "dermatology": [
+        {
+          "q": "How should I prepare for a Dermatology consultation?",
+          "a": "Bring a list of any creams, lotions, or oral medicines you have recently used, along with any allergy history."
+        },
+        {
+          "q": "Can I book a consultation for recurring skin or hair concerns?",
+          "a": "Yes, you can book an OPD appointment online or by phone for evaluation of skin, hair, or nail concerns. Please consult our specialist for personal advice."
+        }
+      ],
+      "ent": [
+        {
+          "q": "What concerns are evaluated in the ENT department?",
+          "a": "Our ENT department evaluates ear, nose, throat, sinus, hearing, and voice-related concerns for both adults and children."
+        },
+        {
+          "q": "Should I bring prior hearing or sinus scan reports?",
+          "a": "Yes, carrying any audiometry tests or CT sinus reports helps your ENT specialist review your history. Please consult our specialist for personal advice."
+        }
+      ],
+      "radiologyPathology": [
+        {
+          "q": "Are diagnostic imaging and lab tests available in-house?",
+          "a": "Yes, both Radiology and an in-house Pathology Lab are available at the hospital for coordinated testing."
+        },
+        {
+          "q": "Do I need a doctor’s prescription for diagnostic tests?",
+          "a": "Many specialized imaging or lab tests require a clinician’s requisition. Please check with our registration desk or bring your doctor’s prescription."
+        }
+      ],
+      "physiotherapy": [
+        {
+          "q": "Who can benefit from Physiotherapy & Wellness sessions?",
+          "a": "Patients recovering from orthopaedic procedures, joint stiffness, or mobility limitations can schedule guided physiotherapy sessions after clinical evaluation."
+        },
+        {
+          "q": "What should I wear or carry for a physiotherapy visit?",
+          "a": "Wear comfortable clothing that allows easy movement and bring your doctor’s referral or X-ray/MRI notes. Please consult our specialist for personal advice."
+        }
+      ]
+    }
+  },
+  "findUs": {
+    "eyebrow": "Visit & Connect",
+    "title": "Find Us Here",
+    "subtitle": "Reach our 24x7 hospital campus at Aaga Chowk, Jabalpur or connect with our care desk.",
+    "addressLabel": "Address",
+    "addressValue": "Aaga Chowk, Baldeobagh, Cherital, Jabalpur, Madhya Pradesh 482002",
+    "phonesLabel": "Phone Numbers",
+    "emailLabel": "Email",
+    "hoursLabel": "Hours",
+    "emergencyLabel": "Emergency",
+    "getDirections": "Get Directions",
+    "callNow": "Call Now",
+    "whatsapp": "WhatsApp",
+    "mapTitle": "Life Medicity Hospital, Aaga Chowk, Jabalpur Location Map",
+    "empanelment": "Empanelment",
+    "insuranceTitle": "Cashless & Insurance Partners"
+  },
+  "footer": {
+    "backToTopAria": "{{name}} - Back to top",
+    "summary": "Life Medicity Hospital is set on an 86,000 sq ft campus with in-house facilities for over 30 multi and super specialities available under one roof.",
+    "quickLinks": "Quick Links",
+    "departments": "Departments",
+    "viewAllDepartments": "View all 15 departments ->",
+    "contactInfo": "Contact Info",
+    "copyright": "© {{year}} {{name}}. All rights reserved.",
+    "terms": "Terms & Conditions",
+    "privacy": "Privacy Policy",
+    "developedBy": "Design & developed by"
+  },
+  "floating": {
+    "groupAria": "Quick contact actions",
+    "whatsappAria": "Chat with Life Medicity Hospital on WhatsApp",
+    "whatsappTooltip": "WhatsApp Us",
+    "callAria": "Call Life Medicity Hospital at {{phone}}",
+    "callTooltip": "Call 24x7: {{phone}}"
+  }
+}
