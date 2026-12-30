@@ -159,7 +159,7 @@ export function LeadPopup() {
         </div>
 
         {/* Right form panel */}
-        <div className="p-5 sm:p-8 md:col-span-7">
+        <div className="min-w-0 p-4 sm:p-8 md:col-span-7">
           <div className="md:hidden mb-3 pr-11">
             <p className="text-[11px] font-semibold uppercase tracking-wider text-brand-green-dark">
               {t('popup.eyebrow')}

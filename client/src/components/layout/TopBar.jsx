@@ -14,7 +14,7 @@ export function TopBar() {
 
   return (
     <div className="bg-brand-navy text-white text-xs sm:text-[13px]">
-      <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-4 py-2 sm:px-6 lg:px-8">
+      <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-2 gap-y-1.5 px-3 py-2 sm:px-6 lg:px-8">
         {/* Left: address + phone + email */}
         <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
           <a

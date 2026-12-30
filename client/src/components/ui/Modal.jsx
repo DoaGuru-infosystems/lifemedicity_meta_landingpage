@@ -24,6 +24,8 @@ export function Modal({
     if (!isOpen) return undefined
 
     const previouslyFocused = document.activeElement
+    const prevBodyOverflow = document.body.style.overflow
+    document.body.style.overflow = 'hidden'
     stop()
 
     const container = dialogRef.current
@@ -65,6 +67,7 @@ export function Modal({
     document.addEventListener('keydown', handleKeyDown)
     return () => {
       document.removeEventListener('keydown', handleKeyDown)
+      document.body.style.overflow = prevBodyOverflow
       start()
       if (previouslyFocused && typeof previouslyFocused.focus === 'function') {
         previouslyFocused.focus()
@@ -78,7 +81,7 @@ export function Modal({
     <AnimatePresence>
       {isOpen && (
         <div
-          className="fixed inset-0 z-50 overflow-y-auto overflow-x-hidden"
+          className="fixed inset-0 z-50 overflow-y-auto overflow-x-hidden overscroll-contain"
           role="dialog"
           aria-modal="true"
           aria-labelledby={titleId}
@@ -92,7 +95,7 @@ export function Modal({
             onClick={onClose}
             aria-hidden="true"
           />
-          <div className="flex min-h-full items-center justify-center p-3 sm:p-4">
+          <div className="flex min-h-full w-full items-center justify-center p-3 sm:p-4">
             <motion.div
               ref={dialogRef}
               tabIndex={-1}
@@ -105,7 +108,7 @@ export function Modal({
                 stiffness: 320,
                 duration: shouldReduceMotion ? 0.05 : undefined,
               }}
-              className={`relative z-10 w-[calc(100vw-1.5rem)] sm:w-full ${maxWidthClass} max-h-[88dvh] overflow-y-auto overflow-x-hidden rounded-2xl bg-white shadow-2xl`}
+              className={`relative z-10 w-full min-w-0 ${maxWidthClass} max-h-[calc(100dvh-1.5rem)] sm:max-h-[88dvh] overflow-y-auto overflow-x-hidden overscroll-contain rounded-2xl bg-white shadow-2xl`}
             >
               <button
                 type="button"

@@ -10,7 +10,7 @@ import {
 import { useTranslation } from 'react-i18next'
 import { INSURANCE_PARTNERS } from '../../data/insurance'
 import { SITE } from '../../data/site'
-import { fadeUp, slideLeft, slideRight, VIEWPORT_CONFIG } from '../../lib/motion'
+import { fadeUp, slideRight, VIEWPORT_CONFIG } from '../../lib/motion'
 import { Button } from '../ui/Button'
 import { SectionHeading } from '../ui/SectionHeading'
 import { WhatsAppIcon } from '../ui/WhatsAppIcon'
@@ -24,7 +24,7 @@ export function FindUs() {
   const shouldReduceMotion = useReducedMotion()
 
   return (
-    <section id="contact" className="bg-gradient-soft py-16 md:py-24">
+    <section id="contact" className="overflow-x-clip bg-gradient-soft py-16 md:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow={t('findUs.eyebrow')}
@@ -172,23 +172,20 @@ export function FindUs() {
           </motion.div>
 
           {/* Right column: Google Maps iframe */}
-          <motion.div
-            className="min-w-0 lg:col-span-7"
-            variants={shouldReduceMotion ? undefined : slideLeft}
-            initial={shouldReduceMotion ? false : 'hidden'}
-            whileInView={shouldReduceMotion ? false : 'visible'}
-            viewport={VIEWPORT_CONFIG}
-          >
-            <div className="h-[280px] sm:h-[380px] lg:h-full lg:min-h-[440px] w-full max-w-full overflow-hidden rounded-3xl border border-slate-200/80 bg-white shadow-lg">
+          <div className="min-w-0 lg:col-span-7">
+            <div className="relative isolate h-[300px] sm:h-[380px] lg:h-full lg:min-h-[440px] w-full overflow-hidden rounded-3xl border border-slate-200/80 bg-white shadow-lg">
               <iframe
                 src={SITE.maps.embedUrl}
                 title={t('findUs.mapTitle')}
-                loading="lazy"
+                width="100%"
+                height="100%"
+                style={{ border: 0 }}
+                allowFullScreen
                 referrerPolicy="no-referrer-when-downgrade"
-                className="block h-full w-full max-w-full border-0"
+                className="absolute inset-0 block h-full w-full border-0"
               />
             </div>
-          </motion.div>
+          </div>
         </div>
 
         {/* Cashless & Insurance Partners */}

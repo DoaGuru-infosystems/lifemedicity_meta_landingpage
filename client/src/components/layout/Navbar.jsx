@@ -48,6 +48,8 @@ export function Navbar() {
   useEffect(() => {
     if (!isMobileOpen) return undefined
 
+    const prevBodyOverflow = document.body.style.overflow
+    document.body.style.overflow = 'hidden'
     stop()
     const container = drawerRef.current
     if (container) {
@@ -83,6 +85,7 @@ export function Navbar() {
     document.addEventListener('keydown', handleKeyDown)
     return () => {
       document.removeEventListener('keydown', handleKeyDown)
+      document.body.style.overflow = prevBodyOverflow
       start()
     }
   }, [isMobileOpen, closeDrawer, stop, start])
@@ -203,7 +206,7 @@ export function Navbar() {
                     stiffness: 300,
                     duration: shouldReduceMotion ? 0.05 : undefined,
                   }}
-                  className="fixed inset-y-0 right-0 z-10 flex w-full max-w-xs flex-col justify-between bg-white p-5 shadow-2xl overflow-y-auto"
+                  className="fixed inset-y-0 right-0 z-10 flex w-full max-w-xs flex-col justify-between bg-white p-5 shadow-2xl overflow-y-auto overscroll-contain"
                 >
                   <div>
                     <div className="flex items-center justify-between border-b border-slate-100 pb-4">

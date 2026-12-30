@@ -126,7 +126,7 @@ export function Appointment({ selectedDepartment = '', onDepartmentChange }) {
   }
 
   return (
-    <section id="appointment" className="bg-surface py-16 md:py-24">
+    <section id="appointment" className="overflow-x-clip bg-surface py-16 md:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow={t('appointment.eyebrow')}
