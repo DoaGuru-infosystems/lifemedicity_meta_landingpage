@@ -81,6 +81,7 @@ export function Modal({
     <AnimatePresence>
       {isOpen && (
         <div
+          data-lenis-prevent
           className="fixed inset-0 z-50 overflow-y-auto overflow-x-hidden overscroll-contain"
           role="dialog"
           aria-modal="true"
@@ -108,7 +109,7 @@ export function Modal({
                 stiffness: 320,
                 duration: shouldReduceMotion ? 0.05 : undefined,
               }}
-              className={`relative z-10 w-full min-w-0 ${maxWidthClass} max-h-[calc(100dvh-1.5rem)] sm:max-h-[88dvh] overflow-y-auto overflow-x-hidden overscroll-contain rounded-2xl bg-white shadow-2xl`}
+              className={`relative z-10 w-full min-w-0 ${maxWidthClass} max-h-[calc(100dvh-1.5rem)] sm:max-h-[88dvh] overflow-y-auto overflow-x-hidden overscroll-contain touch-pan-y rounded-2xl bg-white shadow-2xl [-webkit-overflow-scrolling:touch]`}
             >
               <button
                 type="button"

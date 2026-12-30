@@ -194,6 +194,7 @@ export function Navbar() {
                 <motion.div
                   id="mobile-nav-drawer"
                   ref={drawerRef}
+                  data-lenis-prevent
                   role="dialog"
                   aria-modal="true"
                   aria-label={t('nav.mobileNavAria')}
@@ -206,9 +207,9 @@ export function Navbar() {
                     stiffness: 300,
                     duration: shouldReduceMotion ? 0.05 : undefined,
                   }}
-                  className="fixed inset-y-0 right-0 z-10 flex w-full max-w-xs flex-col justify-between bg-white p-5 shadow-2xl overflow-y-auto overscroll-contain"
+                  className="fixed right-0 top-0 z-10 flex h-dvh max-h-dvh w-full max-w-xs flex-col justify-between overflow-y-auto overflow-x-hidden overscroll-contain touch-pan-y bg-white p-5 pb-[max(1.5rem,env(safe-area-inset-bottom))] shadow-2xl [-webkit-overflow-scrolling:touch]"
                 >
-                  <div>
+                  <div className="shrink-0">
                     <div className="flex items-center justify-between border-b border-slate-100 pb-4">
                       <img
                         src={logo}
@@ -271,7 +272,7 @@ export function Navbar() {
                   </div>
 
                   {/* Quick Contact Actions */}
-                  <div className="mt-6 space-y-2 border-t border-slate-100 pt-4">
+                  <div className="mt-6 shrink-0 space-y-2 border-t border-slate-100 pt-4">
                     <p className="text-xs font-semibold uppercase tracking-wider text-slate-500">
                       {t('nav.quickContact')}
                     </p>
