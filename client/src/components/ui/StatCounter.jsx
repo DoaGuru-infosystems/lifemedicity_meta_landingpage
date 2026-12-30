@@ -11,11 +11,11 @@ export function StatCounter({ value, suffix = '+', label, icon: Icon }) {
       ref={ref}
       className="flex flex-col items-center rounded-2xl bg-white/10 px-4 py-6 text-center text-white backdrop-blur-sm"
     >
-      {Icon && (
+      {/* {Icon && (
         <div className="mb-3 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-white/15 text-white">
           <Icon className="h-6 w-6" aria-hidden="true" />
         </div>
-      )}
+      )} */}
       <div className="font-heading text-3xl font-bold tracking-tight sm:text-4xl">
         {count}
         {suffix}

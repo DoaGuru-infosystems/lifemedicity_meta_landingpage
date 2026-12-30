@@ -144,7 +144,7 @@ export function Hero() {
 
             <motion.div
               variants={shouldReduceMotion ? undefined : fadeUp}
-              className="mt-7 flex flex-wrap items-center gap-3.5"
+              className="mt-7 flex flex-nowrap items-center gap-2 sm:flex-wrap sm:gap-3.5"
             >
               <Button
                 as="a"
@@ -153,6 +153,7 @@ export function Hero() {
                 variant="primary"
                 size="lg"
                 icon={CalendarCheck}
+                className="min-w-0 max-sm:flex-auto max-sm:min-h-[44px] max-sm:px-2.5 max-sm:py-2.5 max-sm:text-[13px] max-sm:gap-1.5"
               >
                 {t('hero.bookAppointment')}
               </Button>
@@ -162,6 +163,7 @@ export function Hero() {
                 variant="outline"
                 size="lg"
                 icon={Phone}
+                className="min-w-0 max-sm:flex-auto max-sm:min-h-[44px] max-sm:px-2.5 max-sm:py-2.5 max-sm:text-[13px] max-sm:gap-1.5"
               >
                 {t('hero.callNow')}
               </Button>
